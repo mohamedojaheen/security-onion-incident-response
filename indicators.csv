@@ -1,0 +1,38 @@
+case,type,value,context
+1,sha256,435bfc4c3a3c887fd39c058e8c11863d5dd1f05e0c7a86e232c93d0e979fdb28,phishing attachment
+1,sha256,9a9d7a41c404b9044a82727996d53222d996f03d71e4839245dbeeaf4c685f77,Formbook executable
+1,sha1,4787a9f2537452a8ef008ed74f568a346215e4e1,Formbook executable
+1,md5,04fec8ba993e5f1f1b6d1120a2ea9613,Formbook executable
+2,sha256,a7447db99ba60c2f7bfd9e9bcfadfb05a4fc0ea214450b76ea85d386db1f727b,lure document
+2,sha256,f67a2de79ed8b4da056619dc29e16824478ee028efb86f53aaa94536f77ef742,VBScript dropper
+3,sha1,97a8033303692f9b7618056e49a24470525f7290,exploit SWF
+3,sha256,b3669ec83fb4bba5257da8c68b32dc15d1a08e9e8c22c7483698f29de2839b5f,exploit SWF
+4,sha256,2a9b0ed40f1f0bc0c13ff35d304689e9cadd633781cbcad1c2d2b92ced3f1c85,first dropper
+4,sha256,5865e801e6324166d6d05b39a14f2a8a798c6eb652831f78c2634f2b7a400eaf,second dropper
+1,domain,jvfilmmakers[.]com,Formbook check-in
+1,domain,ellentscm[.]info,Formbook check-in
+1,domain,sparkyoursukha[.]com,Formbook check-in
+1,domain,jufa123[.]com,Formbook check-in
+1,domain,seorowipe[.]com,Formbook check-in
+1,domain,texowipu14[.]win,Formbook check-in
+1,domain,kowollik[.]email,Formbook check-in
+1,domain,gotrkx[.]com,Formbook check-in
+1,domain,sosssou[.]com,Formbook check-in
+1,domain,canamultimedia[.]com,Formbook check-in
+1,domain,100placesbandb[.]com,Formbook check-in
+1,domain,cerebrumfriend[.]info,Formbook check-in
+1,domain,gatinhas[.]net,Formbook check-in
+1,domain,xn--jjq193ajmav75c[.]com,Formbook check-in
+2,url,hxxps://forum[.]cryptopia[.]gdn/sys[.]exe,second-stage payload
+2,ip:port,162[.]220[.]223[.]28:5938,remote-access relay
+2,ip:port,184[.]172[.]60[.]198:5938,remote-access relay
+3,domain,retrotip[.]visionurbana[.]com[.]ve,redirector
+3,domain,tyu[.]benme[.]com,exploit-kit landing
+3,ip,139[.]59[.]160[.]143,redirector
+3,ip,194[.]87[.]234[.]129,exploit-kit landing
+4,ip:port,103[.]1[.]184[.]108:2404,Remcos C2
+4,ip,217[.]23[.]14[.]81,Dridex SSL blacklist
+4,ip,31[.]22[.]4[.]176,Dridex SSL blacklist
+4,ip,115[.]112[.]43[.]81,Dridex SSL blacklist
+4,ip,203[.]45[.]1[.]75,Dridex SSL blacklist
+4,domain,toptoptop1[.]online,Quasar RAT C2
